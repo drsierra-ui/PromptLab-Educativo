@@ -1,7 +1,7 @@
 # PromptLab Educativo
 
-**Autor:** Ing. Hugo Fernando Trejos S. - MSc  
-**Créditos:** Diseñado y desarrollado por Ing. Hugo Fernando Trejos S. - MSc  
+**Autor:** Diana Rocío Sierra B.  
+**Créditos:** Diseñado y desarrollado por Diana Rocío Sierra B. 
 **Copyright:** © 2026 · Todos los derechos reservados
 
 Aplicación web estática en español para generar prompts personalizados de siete recursos: presentaciones, ilustraciones, infografías, videos, podcasts, mapas conceptuales y mapas mentales.
